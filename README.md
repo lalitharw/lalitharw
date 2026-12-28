@@ -29,7 +29,7 @@
 ### 🏃 ZipStep
 A walking and running tracker built with **Expo (React Native)** and **Laravel**.
 
-- Background GPS tracking with maps powered by MapLibre
+- Background GPS tracking with maps powered by MapBox
 - Offline activity recording with sync to the backend
 - Email and Google sign-in
 
